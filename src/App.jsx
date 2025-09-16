@@ -20,7 +20,6 @@ const App = () => {
           <Route path="/blog" element={<Blog />} />
         </Routes>
       </Router>
-{/*       sample text added */}
     </ThemeProvider>
   );
 };
